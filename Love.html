@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>For My Cute Bubu ❤️</title>
+
+<style>
+    *{
+        margin:0;
+        padding:0;
+        box-sizing:border-box;
+        font-family: 'Poppins', sans-serif;
+    }
+
+    body{
+        height:100vh;
+        display:flex;
+        justify-content:center;
+        align-items:center;
+        background:linear-gradient(135deg,#ffb6c1,#ffd6e7,#ffe4f2);
+        overflow:hidden;
+    }
+
+    .container{
+        width:90%;
+        max-width:350px;
+        background:rgba(255,255,255,0.2);
+        backdrop-filter:blur(10px);
+        border-radius:25px;
+        padding:25px;
+        text-align:center;
+        box-shadow:0 8px 25px rgba(0,0,0,0.15);
+        animation:float 3s ease-in-out infinite;
+    }
+
+    h1{
+        color:#ff2e63;
+        font-size:28px;
+        margin-bottom:10px;
+    }
+
+    p{
+        color:#5a3d55;
+        font-size:17px;
+        line-height:1.6;
+    }
+
+    .heart{
+        font-size:45px;
+        animation:beat 1s infinite;
+        margin:15px 0;
+    }
+
+    .panda{
+        font-size:55px;
+        animation:bounce 2s infinite;
+    }
+
+    .sorry{
+        margin-top:15px;
+        font-weight:bold;
+        color:#c2185b;
+    }
+
+    @keyframes beat{
+        0%,100%{transform:scale(1);}
+        50%{transform:scale(1.2);}
+    }
+
+    @keyframes bounce{
+        0%,100%{transform:translateY(0);}
+        50%{transform:translateY(-10px);}
+    }
+
+    @keyframes float{
+        0%,100%{transform:translateY(0);}
+        50%{transform:translateY(-8px);}
+    }
+
+    /* Floating Hearts */
+    .floating-heart{
+        position:absolute;
+        color:#ff4f81;
+        font-size:20px;
+        animation:rise 6s linear infinite;
+        opacity:0.7;
+    }
+
+    @keyframes rise{
+        0%{
+            transform:translateY(100vh) scale(0.5);
+            opacity:0;
+        }
+        50%{
+            opacity:1;
+        }
+        100%{
+            transform:translateY(-10vh) scale(1.2);
+            opacity:0;
+        }
+    }
+</style>
+</head>
+
+<body>
+
+<div class="container">
+    <div class="panda">🐼</div>
+    <h1>My Cute Bubu ❤️</h1>
+
+    <div class="heart">💖</div>
+
+    <p>
+        You are my cute bubu and cute panda 🐼💕<br><br>
+        I know you're not feeling the best right now,
+        so please take rest and smile a little for me.  
+    </p>
+
+    <p class="sorry">
+        I'm sorry if I upset you 😔<br>
+        I love you sooo much ❤️
+    </p>
+</div>
+
+<!-- Floating Hearts -->
+<div class="floating-heart" style="left:10%; animation-delay:0s;">💗</div>
+<div class="floating-heart" style="left:30%; animation-delay:2s;">💕</div>
+<div class="floating-heart" style="left:50%; animation-delay:4s;">💖</div>
+<div class="floating-heart" style="left:70%; animation-delay:1s;">💘</div>
+<div class="floating-heart" style="left:90%; animation-delay:3s;">❤️</div>
+
+</body>
+</html>
